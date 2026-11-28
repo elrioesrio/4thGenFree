@@ -87,8 +87,5 @@ Bluetooth LE-only adapters (no COM port) aren't supported.
 - You're responsible for following all laws, including emissions and safety laws.
 - Not affiliated with any vehicle manufacturer.
 
-*These documents are general templates, not legal advice. If you distribute the Software widely, have them
-reviewed by a lawyer licensed in your jurisdiction.*
-
 Copyright © 2026 The 4thGenFree Author(s). Released under the MIT License.
 
