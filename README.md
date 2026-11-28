@@ -1,3 +1,4 @@
+[![Downloads](https://img.shields.io/github/downloads/elrioesrio/4thGenFree/total?label=downloads)](https://github.com/elrioesrio/4thGenFree/releases)
 # 4thGenFree
 
 **Free, open-source, read-only OBD-II diagnostics for 4th-generation Ram trucks:**
