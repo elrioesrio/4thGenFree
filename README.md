@@ -9,10 +9,10 @@ Supported engines are the 3.7L V6, 4.7L V8, 3.6L Pentastar, 5.7L HEMI, 6.4L HEMI
 
 > ⚠️ **Read before use.** 4thGenFree is provided **"as is", without warranty, and at your own risk**.
 > It's for information only and isn't a substitute for the official service manual or a qualified technician.
-> **Never use it while driving.** See [DISCLAIMER.md](DISCLAIMER.md).
+> **Never use it while driving.** See [DISCLAIMER.md.
 
 > 4thGenFree is an independent project. It is **not affiliated with or endorsed by Stellantis, FCA US, Ram, Mopar,
-> or Cummins**. See [TRADEMARKS.md](TRADEMARKS.md).
+> or Cummins**. See [TRADEMARKS.md].
 
 ---
 
@@ -72,11 +72,11 @@ Bluetooth LE-only adapters (no COM port) aren't supported.
 
 | Document | What it covers |
 |---|---|
-| [LICENSE](LICENSE) | **MIT License**: free to use, copy, modify and share. Provided "as is" with no warranty or liability |
-| [DISCLAIMER.md](DISCLAIMER.md) | Terms of use, safety, assumption of risk, limitation of liability, indemnification |
-| [PRIVACY.md](PRIVACY.md) | No data collection; what's stored locally |
-| [TRADEMARKS.md](TRADEMARKS.md) | Trademark notices and non-affiliation |
-| [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Licenses for bundled open-source software (Python, Tcl/Tk, pySerial, PyInstaller) |
+| [LICENSE] | **MIT License**: free to use, copy, modify and share. Provided "as is" with no warranty or liability |
+| [DISCLAIMER.md] | Terms of use, safety, assumption of risk, limitation of liability, indemnification |
+| [PRIVACY.md] | No data collection; what's stored locally |
+| [TRADEMARKS.md] | Trademark notices and non-affiliation |
+| [THIRD_PARTY_NOTICES.md] | Licenses for bundled open-source software (Python, Tcl/Tk, pySerial, PyInstaller) |
 
 **When you redistribute** the app or source, keep `LICENSE`, `DISCLAIMER.md`, `PRIVACY.md`, `TRADEMARKS.md` and
 `THIRD_PARTY_NOTICES.md` with it. Modified versions must not be presented as the original project.
