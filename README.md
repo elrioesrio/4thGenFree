@@ -64,7 +64,7 @@ Bluetooth LE-only adapters (no COM port) aren't supported.
   overrides.
 - It doesn't contain manufacturer software, calibration files, security algorithms, or service-manual text. The
   manual-style steps and specs are written independently; always confirm them in the official manual.
-- It doesn't collect or send any data. See [PRIVACY.md](PRIVACY.md).
+- It doesn't collect or send any data. See [PRIVACY.md].
 
 ---
 
